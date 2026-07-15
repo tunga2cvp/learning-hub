@@ -1,0 +1,10 @@
+﻿{
+  "name": "learning-hub",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Frontend interview preparation hub for Binance and WorldQuant roles.",
+  "scripts": {
+    "check": "node scripts/check-structure.js"
+  },
+  "devDependencies": {}
+}
